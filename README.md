@@ -26,4 +26,10 @@ Tranche $200/bar, probe $292.50, trim $298 / re-buy $295, stop −72 / trailing 
 
 ## Hasil grade-local
 
-(TBD — diisi setelah grade-local pertama.)
+Commit `3a09dd6453c02ff39e690282aaee8957b5de0bf4` — **LOLOS** ✅
+
+- Net PnL **+$10,929751** (return 1,09%; di 2x fees tetap +$7,749368)
+- **25 trade**, win rate 9,09%, max drawdown 0,86%, **0 rejected**, fees $3,14
+- Guardrails met (trades ≥ 20, DD ≤ 25%); L1 regrade reproduced byte for byte
+- action_log_sha256 `17ba7f83c8ba77aaf5693c2f7abd70fb88272595d18f8c70a19413777c90f491` (beda dari referensi 4h utama `0a5be4c8…`)
+- Wallet `6CHjggKSs3iy1mhtsqnDmzQtZ3qYvg9pJ2hRQX3iYt2y` (LICENSE copyright + freshness.json, anchor round 34402664)
